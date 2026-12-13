@@ -314,6 +314,6 @@ Your support and feedback are appreciated!
 
 ## 💡 Final Quote
 
-> "Data is the new oil, but insight is the real power."
+> "Data is the foundation, analytics is the vision, and insights are the power behind smarter business decisions."
 
 **Thank you for visiting my project!**
